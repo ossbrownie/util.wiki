@@ -9,7 +9,7 @@ Initializes the storage to supported fields.
 $storageArrayExample = new StorageArrayExample(
     array(
         'id' => 10,
-        'is_example' => true,
+        'isExample' => true,
         'dateTime' => '2017-01-01 00:00:00',
         'reason' => 'Test'
     ),
@@ -27,7 +27,7 @@ class StorageArrayExample extends StorageArray
      */
     protected $fields = array(
         'id' => null,
-        'is_example' => null,
+        'isExample' => null,
         'dateTime' => '2012-03-03 03:03:03',
         'reason' => null
     );
@@ -38,7 +38,7 @@ Initializes the storage to supported fields.
 $storageArrayExample = new StorageArrayExample(
     array(
         'id' => 20,
-        'is_example' => false,
+        'isExample' => false,
         'dateTime' => '2017-02-02 23:59:59',
         'reason' => 'Example'
     )
@@ -50,12 +50,14 @@ $storageArrayExample = new StorageArrayExample(
  * Sets the value in the store for supported field.
  */
 $storageArrayExample->setReason('Hello');
+$storageArrayExample->setIsExample(true);
 ```
 ```php
 /**
  * Gets a value from the store for supported field.
  */
 $reason = $storageArrayExample->getReason();
+$isExample = $storageArrayExample->getIsExample();
 ```
 ```php
 /**
