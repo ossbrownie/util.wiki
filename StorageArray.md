@@ -44,7 +44,7 @@ $storageArrayExample = new StorageArrayExample(
     )
 );
 ```
-### Examples of using
+### Examples of using.
 ```php
 /**
  * Sets the value in the store for supported field.
